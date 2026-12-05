@@ -1,0 +1,4 @@
+# Student data: PowerSchool exports and gradebook CSVs
+*.csv
+*.zip
+powerschool_exports_*/
