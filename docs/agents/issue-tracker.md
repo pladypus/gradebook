@@ -1,7 +1,5 @@
 # Issue tracker: GitHub
 
-> **Setup pending:** this repo has no GitHub remote yet. Before using any `gh issue` command, create the repo, run `git remote add origin <url>`, check that `gh repo view` works, then create the triage labels (see `triage-labels.md`).
-
 Issues and specs for this repo live as GitHub issues. Use the `gh` CLI for all operations.
 
 ## Conventions
