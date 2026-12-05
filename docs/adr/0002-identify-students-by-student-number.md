@@ -4,7 +4,7 @@ Each CSV row is keyed by the school's student number, taken from a student numbe
 
 ## Considered Options
 
-- **Last name.** Used briefly (2026-11-07) because PTP's import screen appeared to say it matched by name and student numbers are hard to find in PTP. Reverted on 2026-11-09 to follow the user guide. A real test import is still needed to confirm it. Last names are also not unique (the sample data has two students with the same one).
+- **Last name.** Used briefly (2026-11-07) because PTP's import screen appeared to say it matched by name and student numbers are hard to find in PTP. Reverted on 2026-11-09 to follow the user guide. A test import on 2026-12-05 (#4) confirmed PTP matches by student number. Last names are also not unique (the sample data has two students with the same one).
 - **A Roster tab mapping names to student numbers**, filled from PTP's "Export Score Template". Built and then dropped once the gradebook got its own student number column.
 
 ## Consequences
