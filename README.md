@@ -98,3 +98,8 @@ The script is marked `@OnlyCurrentDoc`, so it can access only the spreadsheet it
 - Don't name the popup's button handlers after `document` or element properties (`all`, `open`, `close`, `write`, `title`, ...). Inline `onclick` handlers look names up on `document` first, so a handler named `all()` silently calls `document.all` instead.
 - The popup's plain Arial styling is intentional; a Google-style restyle was tried and reverted.
 - Design decisions are recorded in [`docs/adr/`](docs/adr/).
+- CI scans every push and pull request for secrets with [gitleaks](https://github.com/gitleaks/gitleaks). To scan the full history locally with Nix:
+
+  ```sh
+  nix run nixpkgs#gitleaks -- git --redact -v .
+  ```
